@@ -1,0 +1,10 @@
+label {
+    font-size: 1.25vw;
+}
+
+.input {
+    border-radius: 0.25vw;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #AEAEAE;
+}
